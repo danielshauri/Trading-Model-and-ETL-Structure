@@ -1,0 +1,15 @@
+# Security
+.env
+config.py
+secret.py
+
+# Python Environments & Cache
+venv/
+__pycache__/
+*.pyc
+
+# Heavy Data Files
+*.csv
+*.db
+*.xls
+*.sqlite3

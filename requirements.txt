@@ -1,0 +1,21 @@
+# Data Manipulation & Analysis
+pandas
+numpy
+scipy
+
+# Database & SQL
+sqlalchemy
+pymysql
+
+# Statistical Modeling & ML
+arch
+hmmlearn
+scikit-learn
+
+# Data Ingestion
+yfinance
+requests
+MetaTrader5
+
+# Visualization
+matplotlib
